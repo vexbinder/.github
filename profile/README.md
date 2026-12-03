@@ -30,7 +30,7 @@ Run MetaTrader in our cloud terminal from the browser, on your own VPS, or on a 
 ## Your account stays yours
 
 VexBinder never receives your broker password. MetaTrader keeps it, encrypted, inside your own
-terminal. VexBinder is built by 3XB Solutions sp. z o.o., Kraków, Poland, an EU-registered company.
+terminal.
 
 ## Guides
 
