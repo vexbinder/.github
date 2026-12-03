@@ -32,6 +32,12 @@ Run MetaTrader in our cloud terminal from the browser, on your own VPS, or on a 
 VexBinder never receives your broker password. MetaTrader keeps it, encrypted, inside your own
 terminal.
 
+## Examples
+
+[**tradingview-to-metatrader**](https://github.com/vexbinder/tradingview-to-metatrader): ready-to-use
+TradingView alert messages for every action (open, close, partial close, move SL/TP, pending orders,
+ATR stops, risk-based sizing) and Pine Script examples you can automate as they are.
+
 ## Guides
 
 - [TradingView to MT5](https://vexbinder.com/blog/tradingview-to-mt5)
